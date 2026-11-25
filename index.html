@@ -442,7 +442,6 @@ div.pick{cursor:default}
       <li>Hứa thời lượng sáng, diện tích chiếu sáng, hiệu suất</li>
       <li>Ngụ ý nhà nào cũng lắp được</li>
             <li>“Số 1”, “tốt nhất”, “duy nhất”, chê thương hiệu hay quà khác; dùng chữ “sáng suốt” để chê người chọn quà khác</li>
-      <li>Đăng video vào ngày 12/12 (ngày TP Solar ra mắt LT12)</li>
       <li>Nói giá, ưu đãi, quà tặng kèm, ngày chốt đơn, “giao kịp Tết”, in logo, hóa đơn khi TP Solar chưa gửi thông tin chốt</li>
       <li>Khẳng định “phong tục tặng đèn ngày Tết”</li>
       <li>Hứa “đi lại an toàn”, “không lo vấp ngã” khi nói về sáng lối đi</li>
@@ -709,7 +708,7 @@ var LOGO_C="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABXgAAAMPCAYAAABv/L10AA
     $('scenes').innerHTML=p.scenes.map(function(c,i){return '<div class="scene"><span class="num">'+(i+1)+'</span><div><b>'+c[0]+'</b><span class="what">'+c[1]+'</span></div><div class="say2">'+c[2]+'</div></div>';}).join('');
     $('scNote').textContent=p.note;
     $('schH1').innerHTML='Kịch bản 27/11, demo 02–07/12,<br>đợt 1 air trước 10/12, đợt 2 trước 18/12';
-    $('schP').textContent='Hero KOC air ngày 09/12. KOC đợt 1 air trước 10/12, đợt 2 air trước 18/12. TP Solar báo đợt của bạn khi chốt hợp tác. Không đăng ngày 12/12 (ngày ra mắt LT12).';
+    $('schP').textContent='Hero KOC air ngày 09/12. KOC đợt 1 air trước 10/12, đợt 2 air trước 18/12. TP Solar báo đợt của bạn khi chốt hợp tác.';
     $('airD').textContent='10/12 · 18/12';
     $('endCta').textContent='Đợt 1 air trước 10/12 · Đợt 2 air trước 18/12 · Cần hỗ trợ: nhắn người phụ trách booking TP Solar';
     [].forEach.call(document.querySelectorAll('[data-b2b]'),function(e){e.textContent=e.getAttribute(p.b2b?'data-b2b':'data-b2c');});

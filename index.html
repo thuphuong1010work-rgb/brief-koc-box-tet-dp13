@@ -351,6 +351,15 @@ div.pick{cursor:default}
 .kvfolder{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;background:var(--gold);color:#3b2a00;border-radius:14px;padding:14px 20px;margin-top:16px;text-decoration:none;font-weight:700;font-size:18px}
 .kvfolder span{font-weight:500;font-size:15px}
 @media (max-width:900px){.kvgrid{grid-template-columns:1fr}}
+
+.gift{display:grid;grid-template-columns:150px 1fr;gap:18px;align-items:center;margin-top:16px;background:var(--card);border:2px solid var(--gold);border-radius:16px;padding:14px 18px}
+.gift img{width:150px;height:150px;object-fit:cover;border-radius:12px;background:#fff}
+.gift .k{font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#a36d00}
+.gift h3{margin:2px 0 6px;font-size:21px;color:var(--blue)}
+.gift .say{font-size:16.5px;font-style:italic;line-height:1.45}
+.gift .cap{font-size:14.5px;color:var(--mute);margin-top:6px}
+.gift a{display:inline-block;margin-top:8px;background:var(--blue);color:#fff;text-decoration:none;font-weight:700;font-size:14px;padding:7px 14px;border-radius:10px}
+@media (max-width:700px){.gift{grid-template-columns:1fr}.gift img{width:100%;height:auto}}
 </style>
 </head>
 <body>
@@ -380,6 +389,14 @@ div.pick{cursor:default}
     <div class="panel gold"><div class="k">Tên box</div><div class="v">“Quà Tết Sáng Suốt”</div><p class="mini" style="margin-top:6px">Cuối clip nhắc tên box và slogan</p></div>
     <div class="panel"><div class="k">Tên đèn</div><div class="v">“Đèn năng lượng TP Solar DP13”</div><p class="mini" style="margin-top:6px">TP Solar đọc là “Ti pi sô lờ”. Gồm đèn và tấm pin</p></div>
     <div class="panel"><div class="k">Kêu gọi</div><div class="v" id="msgCta"></div><p class="mini" style="margin-top:6px" id="msgCtaSub"></p></div>
+  </div>
+  <div class="gift">
+    <img loading="lazy" src="https://content.pancake.vn/web-media/f2/c1/3c/f3/d39c1c55a5705dec8d9f03bcb31cbe74d0cf2d990dff752f1cf983cf-w:1350-h:1350-l:600063-t:image/jpeg.jpeg" alt="Đèn dây LED pha lê ECOLA 10m">
+    <div><div class="k">Quà tháng 12 · nhắc khi chốt video</div>
+      <h3>Đèn dây LED pha lê ECOLA 10m</h3>
+      <p class="say">“Tháng 12 này mua đèn TP Solar còn có cơ hội nhận đèn dây LED pha lê ECOLA 10m để trang trí Tết. Bấm giỏ hàng xem ưu đãi nha.”</p>
+      <p class="cap">Caption: Tháng 12 mua đèn TP Solar có cơ hội nhận đèn dây LED pha lê ECOLA 10m. Xem ưu đãi tại giỏ hàng.</p>
+      <a href="https://content.pancake.vn/web-media/f2/c1/3c/f3/d39c1c55a5705dec8d9f03bcb31cbe74d0cf2d990dff752f1cf983cf-w:1350-h:1350-l:600063-t:image/jpeg.jpeg" target="_blank" rel="noopener">Xem ảnh quà</a></div>
   </div>
   <p class="lede" style="margin-top:14px"><b>Tình huống tự do, không bắt buộc quay cảnh gia đình đoàn viên.</b> Câu mở gợi ý: <b id="msgOpener"></b></p>
   <div class="free"><span>Về quê ăn Tết</span><span>Đi chúc Tết họ hàng</span><span>Tân gia</span><span>Lần đầu Tết nhà người yêu</span><span>Review mở hộp</span><span>Tình huống hài theo kênh</span><span>Phong cách riêng của bạn</span></div>
@@ -567,7 +584,7 @@ div.pick{cursor:default}
       <li>Hứa thời lượng sáng, diện tích chiếu sáng, hiệu suất</li>
       <li>Ngụ ý nhà nào cũng lắp được</li>
             <li>“Số 1”, “tốt nhất”, “duy nhất”, chê thương hiệu hay quà khác; dùng chữ “sáng suốt” để chê người chọn quà khác</li>
-      <li>Nói giá, ưu đãi, quà tặng kèm, ngày chốt đơn, “giao kịp Tết”, in logo, hóa đơn khi TP Solar chưa gửi thông tin chốt</li>
+      <li>Nói giá, ngày chốt đơn, “giao kịp Tết”, in logo, hóa đơn khi TP Solar chưa gửi thông tin chốt</li>
       <li>Khẳng định “phong tục tặng đèn ngày Tết”</li>
       <li>Hứa “đi lại an toàn”, “không lo vấp ngã” khi nói về sáng lối đi</li>
     </ul></div>
@@ -599,7 +616,7 @@ div.pick{cursor:default}
   <div class="qa" id="qaList">
     <details data-cat="sp"><summary><span><span class="cat">Sản phẩm</span>DP13 là đèn gì?</span></summary><div class="ans">Đèn năng lượng mặt trời mới của TP Solar, có 2 bản <b>DP13.200</b> và <b>DP13.400</b>. <b>Đèn và tấm pin tách rời, nối bằng dây</b>, nên đèn đặt ở chỗ cần sáng, tấm pin đặt ở chỗ có nắng.</div></details>
     <details data-cat="sp"><summary><span><span class="cat">Sản phẩm</span>Tấm pin hai mặt kính là gì?</span></summary><div class="ans">Tấm pin có hai mặt kính (bifacial): mặt trước đón nắng trực tiếp, mặt sau đón ánh sáng phản xạ. Giải thích bằng <b>cảnh quay cận 2 mặt tấm pin</b>, không nêu hiệu suất hay “sạc gấp đôi”.</div></details>
-    <details data-cat="tet"><summary><span><span class="cat">Box Tết</span>Quà Tết Sáng Suốt khác gì đèn thường?</span></summary><div class="ans">Đây là tên của Box Tết. Hộp quà mới <b>có quai xách</b>, mang đi tặng ngay, không phải gói lại. Bên trong là đèn DP13. <b>Giá vẫn là giá đèn</b>, không cộng tiền hộp. Giá, ưu đãi, quà tặng kèm (nếu có) TP Solar gửi sau khi chốt; bạn chưa nói trong video.</div></details>
+    <details data-cat="tet"><summary><span><span class="cat">Box Tết</span>Quà Tết Sáng Suốt khác gì đèn thường?</span></summary><div class="ans">Đây là tên của Box Tết. Hộp quà mới <b>có quai xách</b>, mang đi tặng ngay, không phải gói lại. Bên trong là đèn DP13. <b>Giá vẫn là giá đèn</b>, không cộng tiền hộp. Tháng 12 mua đèn có cơ hội nhận đèn dây LED pha lê ECOLA 10m (xem thẻ “Quà tháng 12” ở mục Thông điệp).</div></details>
     <details data-cat="tet"><summary><span><span class="cat">Box Tết</span>“Đem đèn đi biếu có kỳ không?”</span></summary><div class="ans">Cho xem hộp thật có quai, cảnh cầm đi tặng và bộ đèn bên trong. Nhấn vào việc người tặng nghĩ đến ngôi nhà của người nhận. Không nói về phong tục hay ý nghĩa văn hóa của việc tặng đèn.</div></details>
     <details data-cat="nha"><summary><span><span class="cat">Nhà hợp</span>“Nhà bố mẹ tôi có dùng được không?”</span></summary><div class="ans">Cần 3 điều: <b>có chỗ ngoài trời cần sáng</b>, <b>có chỗ nhận nắng để đặt tấm pin</b>, và <b>dây nối đủ tới</b>. Nhà không đủ điều kiện thì nói rõ, đừng khuyên mua. Thử phần “Nhà có hợp không” bên dưới.</div></details>
     <details data-cat="nha"><summary><span><span class="cat">Nhà hợp</span>Nhà không có chỗ nhận nắng thì sao?</span></summary><div class="ans">Nói thẳng là không hợp, đừng cố bán. Đây là điều TP Solar muốn KOC nói rõ.</div></details>
@@ -608,7 +625,7 @@ div.pick{cursor:default}
     <details data-cat="ts"><summary><span><span class="cat">Thông số</span>Được nói thông số nào?</span></summary><div class="ans">Thông số và bảo hành DP13 <b>đang chờ bộ phận Kỹ thuật duyệt</b>. TP Solar gửi bảng đúng mã trước khi bạn quay. Chỉ nói số trong bảng đó, tối đa 3 số, ghi đúng phiên bản.</div></details>
     <details data-cat="ts"><summary><span><span class="cat">Thông số</span>Được nói “200W”, “400W” không?</span></summary><div class="ans">Không nói số W trong tên gọi như công suất. Khi cần nói công suất, dùng đúng số trong bảng thông số TP Solar gửi.</div></details>
     <details data-cat="ts"><summary><span><span class="cat">Thông số</span>Đèn sáng bao lâu, chiếu được bao rộng?</span></summary><div class="ans"><b>Không hứa</b> thời lượng sáng, diện tích chiếu sáng hay hiệu suất. Hãy quay đèn sáng thật trong điều kiện thực tế để người xem tự thấy.</div></details>
-    <details data-cat="tet"><summary><span><span class="cat">Box Tết</span>Có được nói giá, khuyến mãi không?</span></summary><div class="ans">Giá DP13 đang chờ chốt. Chỉ nói giá và khuyến mãi theo thông tin TP Solar gửi. Không lấy giá DP11 làm giá DP13.</div></details>
+    <details data-cat="tet"><summary><span><span class="cat">Box Tết</span>Có được nói giá, khuyến mãi không?</span></summary><div class="ans">Giá DP13 đang chờ chốt, chỉ nói giá theo thông tin TP Solar gửi. Không lấy giá DP11 làm giá DP13. Ưu đãi tháng 12: nói “mua đèn có cơ hội nhận đèn dây LED pha lê ECOLA 10m”.</div></details>
     <details data-cat="ts"><summary><span><span class="cat">Cách nói</span>Được so sánh với đèn hay quà khác không?</span></summary><div class="ans">Không chê giỏ quà, bánh trà hay thương hiệu khác. Có thể nói nhẹ: “ngoài bánh và trà, còn có thể tặng món dùng được cho ngôi nhà”.</div></details>
   </div>
   <p class="qa-empty" id="qaEmpty">Chưa có câu này. Hỏi trực tiếp người phụ trách booking TP Solar nhé.</p>
@@ -825,7 +842,7 @@ var LOGO_C="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAABXgAAAMPCAYAAABv/L10AA
 <script>
 /* ===== chọn chân dung: đổi nội dung theo người nhận ===== */
 (function(){
-  var P=[{"slug": "chung", "label": "quà Tết biếu gia đình", "tag": "QUÀ TẾT BIẾU GIA ĐÌNH", "b2b": false, "h1": "", "wave": "", "air": "05/12", "airn": 35, "who_h2": "Người con đi xa muốn món quà làm những phút bên bố mẹ đáng nhớ, nhưng ngại quà chỉ đẹp lúc trao", "who": [["Người tặng muốn", "Món quà thiết thực, dùng lâu, hợp với ngôi nhà bố mẹ; làm những phút bên bố mẹ ngày Tết đáng nhớ hơn."], ["Người tặng ngại", "Quà chỉ đẹp lúc trao rồi hết; đèn khô khan, không hợp mối quan hệ; không biết nhà người nhận có chỗ lắp."]], "fit": "Người nhận chính là <b>bố mẹ</b>. Bạn có thể chọn người nhận khác bên dưới nếu hợp với kênh và gia đình của bạn.", "msg": "Key message của chiến dịch", "opener": "“Tết này biếu gì để qua Rằm vẫn còn dùng được?”", "cta": "Bấm giỏ hàng góc trái", "cta_sub": "Gắn giỏ đúng mã ngay khi video lên sóng", "scenes": [["3 giây đầu: tình huống của bạn", "Tự chọn theo phong cách kênh: về quê, đi chúc Tết, tân gia, Tết nhà người yêu, review mở hộp, tình huống hài...", "“Tết này biếu gì để qua Rằm vẫn còn dùng được?”"], ["Băn khoăn của người tặng", "Nêu đúng 1 câu hỏi khách hay có: vì sao tặng đèn dịp Tết, nhà người nhận có dùng được không", "“Tặng đèn thì nhà ông bà có chỗ lắp không ta?”"], ["Tinh tế: mở hộp", "Cận hộp có quai, mở ra thấy đèn và tấm pin xếp gọn", "“Hộp có quai, bên trong là đèn và tấm pin xếp gọn, xách đi chúc Tết là được.”"], ["Phù hợp: lắp ở nhà thật", "Đèn ở chỗ cần sáng, tấm pin hai mặt kính đặt chỗ có nắng, nối dây", "“Đèn gắn ở cổng, tấm pin để chỗ nắng, nối dây là xong.”"], ["Mới mẻ + giá trị dùng thật: bật đèn buổi tối", "Trước và sau khi bật; người nhận nhìn thấy sân, cổng, lối đi sáng lên. Chốt bằng tên box, slogan, giỏ hàng", "“Bánh kẹo qua Rằm là hết, cái đèn này ở lại với cái sân. Quà Tết Sáng Suốt, Tết thêm sáng, thêm phút đoàn viên. Bấm giỏ hàng nha.”"]], "note": "Không bắt buộc quay cảnh gia đình đoàn viên: chọn tình huống hợp kênh của bạn, miễn có cảnh box thật, đèn DP13 lắp thật và sáng thật buổi tối, đủ minh chứng cho 3 giá trị. Hỏi người nhận chỗ lắp trước, đừng mặc định người lớn tuổi tự lắp."}];
+  var P=[{"slug": "chung", "label": "quà Tết biếu gia đình", "tag": "QUÀ TẾT BIẾU GIA ĐÌNH", "b2b": false, "h1": "", "wave": "", "air": "05/12", "airn": 35, "who_h2": "Người con đi xa muốn món quà làm những phút bên bố mẹ đáng nhớ, nhưng ngại quà chỉ đẹp lúc trao", "who": [["Người tặng muốn", "Món quà thiết thực, dùng lâu, hợp với ngôi nhà bố mẹ; làm những phút bên bố mẹ ngày Tết đáng nhớ hơn."], ["Người tặng ngại", "Quà chỉ đẹp lúc trao rồi hết; đèn khô khan, không hợp mối quan hệ; không biết nhà người nhận có chỗ lắp."]], "fit": "Người nhận chính là <b>bố mẹ</b>. Bạn có thể chọn người nhận khác bên dưới nếu hợp với kênh và gia đình của bạn.", "msg": "Key message của chiến dịch", "opener": "“Tết này biếu gì để qua Rằm vẫn còn dùng được?”", "cta": "Bấm giỏ hàng góc trái", "cta_sub": "Gắn giỏ đúng mã ngay khi video lên sóng", "scenes": [["3 giây đầu: tình huống của bạn", "Tự chọn theo phong cách kênh: về quê, đi chúc Tết, tân gia, Tết nhà người yêu, review mở hộp, tình huống hài...", "“Tết này biếu gì để qua Rằm vẫn còn dùng được?”"], ["Băn khoăn của người tặng", "Nêu đúng 1 câu hỏi khách hay có: vì sao tặng đèn dịp Tết, nhà người nhận có dùng được không", "“Tặng đèn thì nhà ông bà có chỗ lắp không ta?”"], ["Tinh tế: mở hộp", "Cận hộp có quai, mở ra thấy đèn và tấm pin xếp gọn", "“Hộp có quai, bên trong là đèn và tấm pin xếp gọn, xách đi chúc Tết là được.”"], ["Phù hợp: lắp ở nhà thật", "Đèn ở chỗ cần sáng, tấm pin hai mặt kính đặt chỗ có nắng, nối dây", "“Đèn gắn ở cổng, tấm pin để chỗ nắng, nối dây là xong.”"], ["Mới mẻ + giá trị dùng thật: bật đèn buổi tối", "Trước và sau khi bật; người nhận nhìn thấy sân, cổng, lối đi sáng lên. Chốt bằng tên box, slogan, giỏ hàng", "“Bánh kẹo qua Rằm là hết, cái đèn này ở lại với cái sân. Quà Tết Sáng Suốt, Tết thêm sáng, thêm phút đoàn viên. Tháng 12 mua đèn còn có cơ hội nhận đèn dây LED pha lê ECOLA 10m, bấm giỏ hàng nha.”"]], "note": "Không bắt buộc quay cảnh gia đình đoàn viên: chọn tình huống hợp kênh của bạn, miễn có cảnh box thật, đèn DP13 lắp thật và sáng thật buổi tối, đủ minh chứng cho 3 giá trị. Hỏi người nhận chỗ lắp trước, đừng mặc định người lớn tuổi tự lắp."}];
   var $=function(id){return document.getElementById(id);};
   function esc(t){return t;}
   function tl(p){
